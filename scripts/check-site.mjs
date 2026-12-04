@@ -51,7 +51,7 @@ try {
       results.interactions.push('Four screenshot tabs, arrow-key tab navigation, proportional costs and gain passed');
       const response = await page.request.head('http://127.0.0.1:4173/downloads/ChefControl-Setup-1.0.0-Windows-x64.exe');
       assert.equal(response.status(), 200);
-      assert.equal(response.headers()['content-length'], '317683829');
+      assert.equal(response.headers()['content-length'], '317682714');
       const range = await page.request.get('http://127.0.0.1:4173/downloads/ChefControl-Setup-1.0.0-Windows-x64.exe', { headers: { Range:'bytes=0-1' } });
       assert.equal(range.status(),206);
       assert.equal((await range.body()).toString(),'MZ');
